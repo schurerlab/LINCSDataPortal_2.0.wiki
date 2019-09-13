@@ -1,0 +1,1 @@
+Signatures are defined as changes in the assay readout of a perturbed sample (e.g. compound treatment, gene overexpression, gene knockdown, disease state) when compared to a control sample (e.g. vehicle treatment, scrambled controls, normal tissue).
