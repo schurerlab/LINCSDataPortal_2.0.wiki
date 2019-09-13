@@ -2,3 +2,5 @@ The Global Metadata Search is a query across three separate categorical metadata
 * perturbations
 * model systems
 * readouts
+
+***Example:  Global Metadata Search***
