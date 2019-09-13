@@ -1,0 +1,1 @@
+![LDP2.0](http://lincsportal.ccs.miami.edu/media/nav/logo.png)
